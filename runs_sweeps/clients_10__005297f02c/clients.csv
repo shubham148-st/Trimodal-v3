@@ -1,0 +1,11 @@
+client_id,rate,modalities,n_samples
+c00,1.0,"['img', 'rain', 'gauge']",13
+c01,1.0,"['img', 'rain', 'gauge']",38
+c02,1.0,"['img', 'rain', 'gauge']",922
+c03,0.5,"['rain', 'gauge']",396
+c04,0.5,"['rain', 'gauge']",283
+c05,0.5,"['rain', 'gauge']",4
+c06,0.5,"['rain', 'gauge']",2
+c07,0.5,['rain'],67
+c08,0.5,['rain'],46
+c09,0.5,['rain'],29

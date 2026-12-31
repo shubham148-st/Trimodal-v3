@@ -1,0 +1,36 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Raw numpy archives (benchmark patches are regenerated deterministically)
+*.npy
+*.npz
+
+# Generated synthetic benchmark datasets (regenerate via sim/generate_benchmark.py)
+data/
+data_easy/
+data_hard/
+data_smoke/
+
+# Smoke / scratch outputs
+runs_smoke/
+results_smoke/
+paper_figures_smoke/
+
+# Virtual environments & IDEs
+.env
+.venv
+env/
+venv/
+ENV/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

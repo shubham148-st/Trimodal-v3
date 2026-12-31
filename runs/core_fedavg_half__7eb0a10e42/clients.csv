@@ -1,0 +1,21 @@
+client_id,rate,modalities,n_samples
+c00,1.0,"['img', 'rain', 'gauge']",202
+c01,1.0,"['img', 'rain', 'gauge']",2
+c02,1.0,"['img', 'rain', 'gauge']",8
+c03,1.0,"['img', 'rain', 'gauge']",172
+c04,1.0,"['img', 'rain', 'gauge']",166
+c05,1.0,"['img', 'rain', 'gauge']",5
+c06,0.5,"['rain', 'gauge']",238
+c07,0.5,"['rain', 'gauge']",184
+c08,0.5,"['rain', 'gauge']",32
+c09,0.5,"['rain', 'gauge']",111
+c10,0.5,"['rain', 'gauge']",13
+c11,0.5,"['rain', 'gauge']",2
+c12,0.5,"['rain', 'gauge']",69
+c13,0.5,"['rain', 'gauge']",81
+c14,0.5,['rain'],231
+c15,0.5,['rain'],2
+c16,0.5,['rain'],2
+c17,0.5,['rain'],191
+c18,0.5,['rain'],76
+c19,0.5,['rain'],13

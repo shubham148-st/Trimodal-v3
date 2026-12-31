@@ -1,0 +1,66 @@
+{
+  "data_dir": "data",
+  "regime": "medium",
+  "setting": "fedrolex",
+  "n_clients": 20,
+  "alpha": 0.2,
+  "tiers": [
+    [
+      1.0,
+      [
+        "img",
+        "rain",
+        "gauge"
+      ],
+      6
+    ],
+    [
+      0.5,
+      [
+        "rain",
+        "gauge"
+      ],
+      8
+    ],
+    [
+      0.5,
+      [
+        "rain"
+      ],
+      6
+    ]
+  ],
+  "participation": 1.0,
+  "rounds": 50,
+  "local_epochs": 2,
+  "batch_size": 32,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "fedprox_mu": 0.01,
+  "server_momentum": 0.7,
+  "stage_momentum": 0.0,
+  "bn_min_samples": 16,
+  "fedlc_tau": 0.5,
+  "pretrained": true,
+  "img_size": 64,
+  "fusion_norm": "layernorm",
+  "aggregate_bn": false,
+  "cbam": true,
+  "backbone_trainable": false,
+  "modality_dropout": 0.0,
+  "masking": "subset",
+  "consistency_weight": 0.15,
+  "loss": "focal",
+  "focal_alpha": 0.75,
+  "focal_gamma": 2.0,
+  "threshold_metric": "f1",
+  "stage_weight": 0.05,
+  "target_mean": 0.0,
+  "target_std": 1.0,
+  "seed": 4,
+  "run_name": "core_fedrolex",
+  "out_dir": "v3/runs",
+  "num_threads": 0,
+  "skip_existing": true,
+  "device": "cuda"
+}

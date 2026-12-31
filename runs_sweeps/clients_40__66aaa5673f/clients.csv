@@ -1,0 +1,41 @@
+client_id,rate,modalities,n_samples
+c00,1.0,"['img', 'rain', 'gauge']",46
+c01,1.0,"['img', 'rain', 'gauge']",2
+c02,1.0,"['img', 'rain', 'gauge']",16
+c03,1.0,"['img', 'rain', 'gauge']",9
+c04,1.0,"['img', 'rain', 'gauge']",5
+c05,1.0,"['img', 'rain', 'gauge']",2
+c06,1.0,"['img', 'rain', 'gauge']",6
+c07,1.0,"['img', 'rain', 'gauge']",2
+c08,1.0,"['img', 'rain', 'gauge']",145
+c09,1.0,"['img', 'rain', 'gauge']",2
+c10,1.0,"['img', 'rain', 'gauge']",2
+c11,1.0,"['img', 'rain', 'gauge']",5
+c12,0.5,"['rain', 'gauge']",167
+c13,0.5,"['rain', 'gauge']",26
+c14,0.5,"['rain', 'gauge']",2
+c15,0.5,"['rain', 'gauge']",20
+c16,0.5,"['rain', 'gauge']",12
+c17,0.5,"['rain', 'gauge']",11
+c18,0.5,"['rain', 'gauge']",50
+c19,0.5,"['rain', 'gauge']",11
+c20,0.5,"['rain', 'gauge']",155
+c21,0.5,"['rain', 'gauge']",13
+c22,0.5,"['rain', 'gauge']",6
+c23,0.5,"['rain', 'gauge']",288
+c24,0.5,"['rain', 'gauge']",312
+c25,0.5,"['rain', 'gauge']",7
+c26,0.5,"['rain', 'gauge']",6
+c27,0.5,"['rain', 'gauge']",2
+c28,0.5,['rain'],48
+c29,0.5,['rain'],200
+c30,0.5,['rain'],2
+c31,0.5,['rain'],2
+c32,0.5,['rain'],15
+c33,0.5,['rain'],9
+c34,0.5,['rain'],29
+c35,0.5,['rain'],72
+c36,0.5,['rain'],22
+c37,0.5,['rain'],2
+c38,0.5,['rain'],63
+c39,0.5,['rain'],6
